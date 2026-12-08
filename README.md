@@ -565,8 +565,8 @@ body {
 ## OUTPUT:
 ![alt text](<EXP 5 OP1.png>)
 ![alt text](<EXP 5 OP2.png>)
-![alt text](<EXP 5 OP 3.png>)
 ![alt text](<EXP 5 OP4.png>)
+![alt text](<EXP 5 OP 3.png>)
 ![alt text](<EXP 5 OP5.png>)
 
 ## RESULT:
